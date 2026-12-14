@@ -1,0 +1,97 @@
+[
+  {
+    "id": "llacay19",
+    "ref": "Barbara Llacay and Gilbert Peffer (2019). Impact of Basel III Countercyclical Measures on Financial Stability: An Agent-Based Model. Journal of Artificial Societies and Social Simulation, 22(1), article 6.",
+    "doi": "10.18564/jasss.3927",
+    "url": "https://jasss.soc.surrey.ac.uk/22/1/6.html"
+  },
+  {
+    "id": "danielsson04",
+    "ref": "Jón Daníelsson, Hyun Song Shin and Jean-Pierre Zigrand (2004). The Impact of Risk Regulation on Price Dynamics. Journal of Banking & Finance, 28(5), 1069–1087.",
+    "doi": "10.1016/S0378-4266(03)00113-4",
+    "url": "https://eprints.lse.ac.uk/16628/1/Danielsson_Shin_Zigrand_Impact-of-risk-regulation-on-price-dynamics_2004.pdf"
+  },
+  {
+    "id": "aymanns15",
+    "ref": "Christoph Aymanns and J. Doyne Farmer (2015). The Dynamics of the Leverage Cycle. Journal of Economic Dynamics and Control, 50, 155–179.",
+    "doi": "10.1016/j.jedc.2014.09.015",
+    "url": "https://www.inet.ox.ac.uk/publications/dynamics-of-the-leverage-cycle"
+  },
+  {
+    "id": "harvey18",
+    "ref": "Campbell R. Harvey, Edward Hoyle, Russell Korgaonkar, Sandy Rattray, Matthew Sargaison and Otto Van Hemert (2018). The Impact of Volatility Targeting. The Journal of Portfolio Management, 45(1), 14–33.",
+    "doi": "10.3905/jpm.2018.45.1.014",
+    "url": "https://people.duke.edu/~charvey/Research/Published_Papers/P135_The_impact_of.pdf"
+  },
+  {
+    "id": "harvey25",
+    "ref": "Campbell R. Harvey, Michele G. Mazzoleni and Alessandro Melone (2025, revised January 2026). The Unintended Consequences of Rebalancing. NBER Working Paper No. 33554.",
+    "doi": "10.3386/w33554",
+    "url": "https://www.nber.org/papers/w33554"
+  },
+  {
+    "id": "coval07",
+    "ref": "Joshua Coval and Erik Stafford (2007). Asset Fire Sales (and Purchases) in Equity Markets. Journal of Financial Economics, 86(2), 479–512.",
+    "doi": "10.1016/j.jfineco.2006.09.007",
+    "url": "https://www.hbs.edu/ris/download.aspx?name=Asset+Fire+Sales+in+Equity+Markets.pdf"
+  },
+  {
+    "id": "jorion07",
+    "ref": "Philippe Jorion (2007). Bank Trading Risk and Systemic Risk. In Mark Carey and René M. Stulz (eds.), The Risks of Financial Institutions, 29–58. University of Chicago Press.",
+    "doi": "10.7208/chicago/9780226092980.003.0002",
+    "url": "https://www.nber.org/system/files/chapters/c9605/c9605.pdf"
+  },
+  {
+    "id": "cont14",
+    "ref": "Rama Cont, Arseniy Kukanov and Sasha Stoikov (2014). The Price Impact of Order Book Events. Journal of Financial Econometrics, 12(1), 47–88.",
+    "doi": "10.1093/jjfinec/nbt003",
+    "url": "https://academic.oup.com/jfec/article-abstract/12/1/47/816163"
+  },
+  {
+    "id": "buis24",
+    "ref": "Boyd Buis, Mary Pieterse-Bloem, Willem F. C. Verschoor and Remco C. J. Zwinkels (2024). Gamma Positioning and Market Quality. Journal of Economic Dynamics and Control, 164, article 104880.",
+    "doi": "10.1016/j.jedc.2024.104880",
+    "url": "https://pure.eur.nl/en/publications/gamma-positioning-and-market-quality/"
+  },
+  {
+    "id": "cont01",
+    "ref": "Rama Cont (2001). Empirical Properties of Asset Returns: Stylized Facts and Statistical Issues. Quantitative Finance, 1(2), 223–236.",
+    "doi": "10.1080/713665670",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/713665670"
+  },
+  {
+    "id": "kirman93",
+    "ref": "Alan Kirman (1993). Ants, Rationality, and Recruitment. Quarterly Journal of Economics, 108(1), 137–156.",
+    "doi": "10.2307/2118498"
+  },
+  {
+    "id": "bs73",
+    "ref": "Fischer Black and Myron Scholes (1973). The Pricing of Options and Corporate Liabilities. Journal of Political Economy, 81(3), 637–654.",
+    "doi": "10.1086/260062"
+  },
+  {
+    "id": "rm96",
+    "ref": "J.P. Morgan and Reuters (1996). RiskMetrics Technical Document. 4th edition, New York, December. Daily exponential decay specification.",
+    "url": "https://www.msci.com/documents/10199/5915b101-4206-4ba0-aee2-3449d5c7e95a"
+  },
+  {
+    "id": "boll86",
+    "ref": "Tim Bollerslev (1986). Generalized Autoregressive Conditional Heteroskedasticity. Journal of Econometrics, 31(3), 307–327.",
+    "doi": "10.1016/0304-4076(86)90063-1"
+  },
+  {
+    "id": "holm79",
+    "ref": "Sture Holm (1979). A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics, 6(2), 65–70.",
+    "url": "https://www.jstor.org/stable/4615733"
+  },
+  {
+    "id": "efron79",
+    "ref": "Bradley Efron (1979). Bootstrap Methods: Another Look at the Jackknife. Annals of Statistics, 7(1), 1–26.",
+    "doi": "10.1214/aos/1176344552"
+  },
+  {
+    "id": "cp34",
+    "ref": "C. J. Clopper and E. S. Pearson (1934). The Use of Confidence or Fiducial Limits Illustrated in the Case of the Binomial. Biometrika, 26(4), 404–413.",
+    "doi": "10.1093/biomet/26.4.404"
+  }
+]
